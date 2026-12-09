@@ -1,5 +1,10 @@
 //! SigmaOS-vhost — backend-dispatch library.
+//!
+//! Plus a vhost-user wire model: message envelope decode, request
+//! opcodes, feature/mem-table/vring-addr/config payload codecs.
 #![forbid(unsafe_code)]
+
+pub mod vhost_user;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
