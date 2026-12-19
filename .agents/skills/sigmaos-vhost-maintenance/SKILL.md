@@ -1,6 +1,6 @@
 ---
 name: sigmaos-vhost-maintenance
-description: Maintain SigmaOS-vhost (system): vhost component
+description: "Maintain SigmaOS-vhost (system): vhost component"
 ---
 
 # SigmaOS-vhost Maintenance & Parity Skill
