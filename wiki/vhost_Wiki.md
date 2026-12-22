@@ -4,7 +4,7 @@ vhost component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-vhost`
 - **Maturity:** Implemented
 - **Language:** rust
 
